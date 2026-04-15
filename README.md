@@ -25,7 +25,7 @@
         <img src="assets/polite-feedback-llm.jpeg" alt="Polite Feedback LLM" width="100%"/>
       </a>
       <br><br>
-      <p>Teachers vent, the LLM translates. A tool that takes raw, unfiltered report-card notes and returns polished, constructive feedback in both <strong>English and Brazilian Portuguese</strong> — keeping the real observations, dropping the frustration.</p>
+      <p>Teachers vent, the LLM translates. A tool that takes raw, unfiltered report-card notes and returns polished, constructive feedback in both <strong>English and Brazilian Portuguese</strong> keeping the real observations, dropping the frustration.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=white"/>
         <img src="https://img.shields.io/badge/Flask-1a1a2e?style=flat-square&logo=flask&logoColor=white"/>
@@ -55,7 +55,7 @@
         <img src="assets/contexto-embeddings.jpeg" alt="Contexto Embeddings" width="100%"/>
       </a>
       <br><br>
-      <p>A <em>Contexto</em>-style word guessing game built to interrogate <strong>how embedding models behave across languages</strong>. Four models (OpenAI, Gemini, Qwen3, Serafim) rank your guesses side by side — making cross-model and cross-language differences visible and fun to explore.</p>
+      <p>A <em>Contexto</em>-style word guessing game built to interrogate <strong>how embedding models behave across languages</strong>. Four models (OpenAI, Gemini, Qwen3, Serafim) rank your guesses side by side making cross-model and cross-language differences visible and fun to explore.</p>
       <p>
         <img src="https://img.shields.io/badge/HuggingFace-1a1a2e?style=flat-square&logo=huggingface&logoColor=FFD21E"/>
         <img src="https://img.shields.io/badge/FastAPI-1a1a2e?style=flat-square&logo=fastapi&logoColor=009688"/>
@@ -69,7 +69,7 @@
         <img src="assets/mapeamento-regionalismos-brasil.png" alt="Mapeamento de Regionalismos" width="100%"/>
       </a>
       <br><br>
-      <p>An interactive dashboard mapping <strong>lexical variation across Brazilian Portuguese dialect zones</strong>. Search a word and see where it concentrates geographically — or explore each region's most characteristic vocabulary ranked by keyness (Dunning G²).</p>
+      <p>An interactive dashboard mapping <strong>lexical variation across Brazilian Portuguese dialect zones</strong>. Search a word and see where it concentrates geographically or explore each region's most characteristic vocabulary ranked by keyness (Dunning G²).</p>
       <p>
         <img src="https://img.shields.io/badge/spaCy-1a1a2e?style=flat-square&logo=spacy&logoColor=09A3D5"/>
         <img src="https://img.shields.io/badge/HuggingFace-1a1a2e?style=flat-square&logo=huggingface&logoColor=FFD21E"/>
