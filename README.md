@@ -1,10 +1,6 @@
 <div align="center">
 
-<pre>
-  /\_____/\
- (  ◕ ω ◕ )   "teaching machines to understand humans"
-  > ♡  ♡ <    
-</pre>
+`ฅ^•ﻌ•^ฅ` *"teaching machines to understand humans"*
 
 # Mariana Miranda
 
