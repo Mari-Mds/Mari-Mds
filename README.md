@@ -1,10 +1,10 @@
 <div align="center">
 
-```
+<pre>
   /\_____/\
  (  ◕ ω ◕ )   "teaching machines to understand humans"
   > ♡  ♡ <    
-```
+</pre>
 
 # Mariana Miranda
 
@@ -16,14 +16,6 @@
 [![Email](https://img.shields.io/badge/Email-0A0A0A?style=flat&logo=gmail&logoColor=white)](mailto:marianamds.sma@gmail.com)
 
 </div>
-
----
-
-## `> whoami`
-
-Hey! I'm Mariana, a computational linguist interested in making language models smarter, more honest, and less weird.
-
-I work at the intersection of **linguistics** and **AI**, building NLP pipelines and LLM-powered applications that actually make sense of human language. And I'm probably all the time being supervised by a cat.
 
 ---
 
@@ -91,6 +83,14 @@ I work at the intersection of **linguistics** and **AI**, building NLP pipelines
     </td>
   </tr>
 </table>
+
+---
+
+## `> whoami`
+
+Hey! I'm Mariana, a computational linguist interested in making language models smarter, more honest, and less weird.
+
+I work at the intersection of **linguistics** and **AI**, building NLP pipelines and LLM-powered applications that actually make sense of human language. And I'm probably all the time being supervised by a cat.
 
 ---
 
