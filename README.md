@@ -2,15 +2,15 @@
 
 ```
   /\_____/\
- (  ◕ ω ◕ )   "teaching machines to understand humans
-  > ♡  ♡ <     (and sometimes cats)"
+ (  ◕ ω ◕ )   "teaching machines to understand humans"
+  > ♡  ♡ <    
 ```
 
 # Mariana Miranda
 
 **Computational Linguist · NLP · LLM Applications**
 
-*Bridging the gap between human language and machine understanding — one token at a time.*
+*Bridging the gap between human language and machine understanding one token at a time.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mari-mds/)
 [![Email](https://img.shields.io/badge/Email-0A0A0A?style=flat&logo=gmail&logoColor=white)](mailto:marianamds.sma@gmail.com)
@@ -21,35 +21,9 @@
 
 ## `> whoami`
 
-Hey! I'm Mariana — a computational linguist obsessed with making language models smarter, more honest, and less weird.
+Hey! I'm Mariana, a computational linguist interested in making language models smarter, more honest, and less weird.
 
-I work at the intersection of **linguistics** and **AI**, building NLP pipelines and LLM-powered applications that actually make sense of human language. When I'm not prompting models or parsing syntax trees, I'm probably being supervised by a cat.
-
----
-
-## `> tech_stack`
-
-**Language & NLP**
-
-![Python](https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-1a1a2e?style=flat-square&logo=spacy&logoColor=09A3D5)
-![NLTK](https://img.shields.io/badge/NLTK-1a1a2e?style=flat-square&logo=python&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-1a1a2e?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![Transformers](https://img.shields.io/badge/Transformers-1a1a2e?style=flat-square&logo=huggingface&logoColor=FFD21E)
-
-**LLM & AI**
-
-![LangChain](https://img.shields.io/badge/LangChain-1a1a2e?style=flat-square&logo=chainlink&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-1a1a2e?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Claude_API-1a1a2e?style=flat-square&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-1a1a2e?style=flat-square&logo=ollama&logoColor=white)
-
-**ML & Data**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-1a1a2e?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1a1a2e?style=flat-square&logo=scikitlearn&logoColor=F7931E)
-![Pandas](https://img.shields.io/badge/Pandas-1a1a2e?style=flat-square&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-1a1a2e?style=flat-square&logo=jupyter&logoColor=F37626)
+I work at the intersection of **linguistics** and **AI**, building NLP pipelines and LLM-powered applications that actually make sense of human language. And I'm probably all the time being supervised by a cat.
 
 ---
 
@@ -120,6 +94,32 @@ I work at the intersection of **linguistics** and **AI**, building NLP pipelines
 
 ---
 
+## `> tech_stack`
+
+**Language & NLP**
+
+![Python](https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-1a1a2e?style=flat-square&logo=spacy&logoColor=09A3D5)
+![NLTK](https://img.shields.io/badge/NLTK-1a1a2e?style=flat-square&logo=python&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-1a1a2e?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![Transformers](https://img.shields.io/badge/Transformers-1a1a2e?style=flat-square&logo=huggingface&logoColor=FFD21E)
+
+**LLM & AI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1a1a2e?style=flat-square&logo=chainlink&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-1a1a2e?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Claude_API-1a1a2e?style=flat-square&logo=anthropic&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-1a1a2e?style=flat-square&logo=ollama&logoColor=white)
+
+**ML & Data**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-1a1a2e?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1a1a2e?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![Pandas](https://img.shields.io/badge/Pandas-1a1a2e?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-1a1a2e?style=flat-square&logo=jupyter&logoColor=F37626)
+
+---
+
 ## `> currently`
 
 ```python
@@ -139,7 +139,7 @@ cat_supervision_level = "maximum"
 <div align="center">
 
 *"Language is the dress of thought."*
-— Samuel Johnson (probably didn't have LLMs in mind, but still applies)
+- Samuel Johnson (probably didn't have LLMs in mind, but still applies)
 
 `ฅ^•ﻌ•^ฅ`
 
